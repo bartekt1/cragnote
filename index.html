@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CragNote – dziennik wspinacza</title>
+<meta name="description" content="CragNote: dziennik wspinaczkowy i przewodnik po skałach na Androida. Bez konta, bez reklam, działa bez zasięgu.">
+<link rel="icon" href="ikona.png">
+<style>
+  :root { --bg: #f3ede1; --ink: #1d1b16; --muted: #5d574b; --accent: #9a3f22; --orange: #e8621a; --line: #d8cfbd; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14201a; --ink: #ece6d8; --muted: #a9a293; --accent: #e8865e; --orange: #f07a36; --line: #2e3a33; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  header img { width: 112px; height: 112px; border-radius: 24px; }
+  h1 { font-size: 44px; line-height: 1; margin: 0; letter-spacing: 0.5px; }
+  h1 span { color: var(--orange); }
+  .tag { color: var(--accent); font-weight: 700; text-transform: uppercase; margin: 6px 0 0; }
+  h2 { font-size: 20px; margin: 32px 0 8px; border-top: 1px solid var(--line); padding-top: 20px; }
+  ul { padding-left: 22px; } li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .btn { display: inline-block; margin-top: 20px; padding: 12px 20px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+  .muted { color: var(--muted); font-size: 15px; }
+  footer { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="ikona.png" alt="">
+  <div>
+    <h1>CRAG<span>NOTE</span></h1>
+    <p class="tag">Dziennik wspinacza i przewodnik po skałach</p>
+  </div>
+</header>
+
+<p>Zapisuj przejścia, przeglądaj skały, topo i mapę. Bez konta, bez reklam, bez śledzenia. Twoje dane zostają w telefonie.</p>
+<a class="btn" href="https://play.google.com/store/apps/details?id=app.cruxlog">Pobierz z Google Play</a>
+
+<h2>Co potrafi</h2>
+<ul>
+  <li>Dziennik przejść: styl, wycena w skali krakowskiej, UIAA i francuskiej, partnerzy, notatki, zdjęcia.</li>
+  <li>Paczki skał do pobrania, topo z liniami dróg, mapa z najbliższymi skałami.</li>
+  <li>Statystyki, cele, wyprawy i karty do udostępnienia.</li>
+  <li>Działa bez zasięgu. Kopia zapasowa do folderu, który sam wybierasz (np. Dysk Google).</li>
+</ul>
+
+<h2 lang="en">In English</h2>
+<p lang="en">CragNote is a climbing logbook and crag guide for Android. No account, no ads, no tracking: your data stays on your phone. Formerly Cruxlog.</p>
+
+<footer>
+  <a href="privacy.html">Polityka prywatności / Privacy policy</a>
+  <a href="mailto:cruxlogger@gmail.com">cruxlogger@gmail.com</a>
+  <p class="muted">CragNote (dawniej Cruxlog). © 2026 Bartosz Tyczyński.</p>
+</footer>
+</main>
+</body>
+</html>
